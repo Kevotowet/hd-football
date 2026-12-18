@@ -1,0 +1,6 @@
+{
+  "name": "Matchday HD",
+  "description": "Watch live HD football broadcasts, multi-angle tactical feeds, match highlights, and real-time league coverage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
